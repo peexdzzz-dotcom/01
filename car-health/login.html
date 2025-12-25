@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Vehicle Access</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header small">
+    <div class="title">Vehicle Access</div>
+  </div>
+
+  <!-- Current User -->
+  <div class="card center">
+    <p class="label">ผู้ใช้งานปัจจุบัน</p>
+    <h3 id="user">-</h3>
+    <button onclick="scanCard()">Scan Card</button>
+  </div>
+
+  <!-- Log Table -->
+  <div class="log-box">
+    <p class="label">ประวัติการเข้าใช้งาน</p>
+
+    <table class="log-table">
+      <thead>
+        <tr>
+          <th>ชื่อ</th>
+          <th>วันที่</th>
+          <th>เวลา</th>
+        </tr>
+      </thead>
+      <tbody id="logBody"></tbody>
+    </table>
+  </div>
+
+  <!-- Back -->
+  <button onclick="goBack()">← กลับหน้า Health</button>
+
+  <p class="mode">Simulation Mode – Access Control</p>
+
+</div>
+
+<script src="js/logic.js"></script>
+</body>
+</html>

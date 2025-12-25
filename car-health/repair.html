@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Repair Recommendation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header small">
+    <div class="title">Repair Recommendation</div>
+  </div>
+
+  <!-- Area Select -->
+  <div class="card">
+    <p class="label">เลือกพื้นที่</p>
+    <select id="area" onchange="renderRepair()">
+      <option value="bangkok">กรุงเทพฯ</option>
+      <option value="chiangmai">เชียงใหม่</option>
+      <option value="khonkaen">ขอนแก่น</option>
+    </select>
+  </div>
+
+  <!-- Repair List -->
+  <div class="repair-box">
+    <p class="label">อู่ที่แนะนำ</p>
+    <ul id="repairList"></ul>
+  </div>
+
+  <!-- Back -->
+  <button onclick="goBack()">← กลับหน้า Health</button>
+
+  <p class="mode">Simulation Mode – Repair Suggestion</p>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/logic.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Vehicle Health</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header small">
+    <div class="title">Vehicle Health</div>
+  </div>
+
+  <!-- Score Section -->
+  <div class="score-box">
+    <p id="scenario" style="font-size:12px; color:#555;"></p>
+    <div id="score">Health Score: -</div>
+    <div id="risk"></div>
+    <p id="summary"></p>
+    <p id="lastCheck" class="last-check"></p>
+  </div>
+
+  <!-- Status List -->
+  <ul class="status-list">
+    <li id="engine">🔧 เครื่องยนต์</li>
+    <li id="battery">🔋 แบตเตอรี่</li>
+    <li id="tire">🛞 ยางรถยนต์</li>
+    <li id="light">💡 ระบบไฟ</li>
+    <li id="exhaust">🌫️ ท่อไอเสีย</li>
+  </ul>
+
+  <!-- Actions -->
+  <button onclick="goLogin()">สแกนบัตร / ประวัติ</button>
+  <button onclick="goRepair()">แนะนำอู่ซ่อมใกล้บ้าน</button>
+  <button onclick="goBack()">← กลับหน้าแรก</button>
+
+  <p class="mode">Simulation Mode – Demo System</p>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h4 id="modalTitle"></h4>
+    <p id="modalDetail"></p>
+    <p id="modalAdvice"></p>
+    <button onclick="closeModal()">ปิด</button>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/logic.js"></script>
+</body>
+</html>
